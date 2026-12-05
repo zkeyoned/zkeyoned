@@ -46,6 +46,12 @@ Applied mathematics student who builds AI tools that people actually use: real-t
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=zkeyoned&theme=github_dark" alt="Repos per language" />
 <img src="https://streak-stats.demolab.com/?user=zkeyoned&background=0d1117&ring=f0a500&fire=f0a500&currStreakLabel=f0a500&sideLabels=c9d1d9&dates=8b949e&border=30363d" alt="GitHub streak" />
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zkeyoned/zkeyoned/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zkeyoned/zkeyoned/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/zkeyoned/zkeyoned/output/github-contribution-grid-snake.svg" />
+</picture>
+
 </div>
 
 #### `/04` Currently
