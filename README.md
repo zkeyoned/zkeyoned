@@ -52,3 +52,5 @@ Applied mathematics student who builds AI tools that people actually use: real-t
 
 - Preparing for MCM/ICM 2027 and the Hackbridge × neXus hackathon
 - Learning analysis the hard way: uniform convergence, Weierstrass approximation, and friends
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F0A500,100:0D1117&height=110&section=footer&text=&fontSize=0" alt="" width="100%" />
